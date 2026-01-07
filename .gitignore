@@ -1,0 +1,54 @@
+# Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+*.xcworkspace
+
+# Carthage
+Carthage/Build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+build/
+*.o
+*.a
+*.dylib
+
+# Test outputs
+*.xcresult
+
+# Secrets (never commit)
+*.env
+.env.*
+secrets/
+credentials/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
